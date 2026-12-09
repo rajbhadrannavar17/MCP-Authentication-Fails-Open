@@ -1,0 +1,6 @@
+title: "Authentication fails open"
+description: "Explore the impact of an MCP server accepting an unrecognized bearer token."
+url: "https://rajbhadrannavar17.github.io"
+baseurl: "/mcp-authentication-fails-open"
+markdown: kramdown
+permalink: pretty
