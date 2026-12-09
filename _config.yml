@@ -1,4 +1,4 @@
-title: "Authentication fails open"
+title: "PortSwigger Lab Notes"
 description: "Explore the impact of an MCP server accepting an unrecognized bearer token."
 url: "https://rajbhadrannavar17.github.io"
 baseurl: "/mcp-authentication-fails-open"
