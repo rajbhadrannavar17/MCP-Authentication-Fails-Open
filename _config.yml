@@ -1,6 +1,6 @@
 title: "PortSwigger Lab Notes"
-description: "Explore the impact of an MCP server accepting an unrecognized bearer token."
+description: "PortSwigger lab walkthrough showing how accepting an invalid bearer token can bypass authentication and expose privileged MCP operations."
 url: "https://rajbhadrannavar17.github.io"
-baseurl: "/mcp-authentication-fails-open"
+baseurl: "/MCP-Authentication-Fails-Open"
 markdown: kramdown
 permalink: pretty

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Authentication fails open"
-description: "Explore the impact of an MCP server accepting an unrecognized bearer token."
+title: "MCP Server Authentication Fails Open"
+description: "PortSwigger lab walkthrough showing how accepting an invalid bearer token can bypass authentication and expose privileged MCP operations."
 permalink: /
 ---
 
